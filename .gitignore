@@ -1,0 +1,14 @@
+# Security (NEVER commit these)
+.env
+.env.local
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+env/
+
+# System files
+.DS_Store
