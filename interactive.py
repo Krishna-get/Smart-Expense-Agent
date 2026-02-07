@@ -7,9 +7,9 @@ from datetime import datetime, timedelta
 from colorama import init, Fore, Style
 from dotenv import load_dotenv
 
-from models import Policy, TransactionCategory, DelegationPolicy, data_store
+from enforcement.models import Policy, TransactionCategory, DelegationPolicy, data_store
 from agent import create_agent
-from mcp_server import mcp_server
+from planning.mcp_server import mcp_server
 
 init(autoreset=True)
 load_dotenv()
